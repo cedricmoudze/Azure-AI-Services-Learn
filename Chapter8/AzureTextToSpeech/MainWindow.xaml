@@ -1,0 +1,19 @@
+﻿<Window x:Class="AzureTextToSpeech.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Azure Text to Speech" Height="250" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBox Name="TxtInput" Width="360" Height="100" 
+                 TextWrapping="Wrap" AcceptsReturn="True"/>
+        <ComboBox Name="CmbVoices" Width="360" Height="30" 
+                  Margin="0,10,0,0" Grid.Row="1"/>
+        <Button Name="btnSpeak" Content="Convert to Speech" 
+                Width="150" Height="30" Margin="0,10,0,0" 
+                Grid.Row="2" Click="BtnSpeak_Click"/>
+    </Grid>
+</Window>

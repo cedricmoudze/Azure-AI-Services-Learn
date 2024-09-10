@@ -1,0 +1,17 @@
+﻿<Window x:Class="AzureSpeechToText.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Azure Speech to Text" Height="200" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Button Name="btnOpenFile" Content="Open Audio File" 
+                Width="120" Height="30" Click="BtnOpenFile_Click"/>
+        <TextBox Name="txtTranscription" Width="360" Height="100" 
+                 Margin="0,10,0,0" TextWrapping="Wrap" Grid.Row="1"/>
+        <Label Name="LblStatus" Content="Status: Idle" Margin="0,10,0,0" Grid.Row="2" />
+    </Grid>
+</Window>

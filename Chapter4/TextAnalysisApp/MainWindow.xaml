@@ -1,0 +1,30 @@
+﻿<Window x:Class="TextAnalysisApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TextAnalysisApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Button Content="Open File" HorizontalAlignment="Left" VerticalAlignment="Top" Width="100" Margin="10,10,0,0" Click="OpenFileButton_Click"/>
+        <TextBox Grid.Row="1" Name="FileContentTextBox" HorizontalAlignment="Left" Height="100" Margin="10,50,0,0" VerticalAlignment="Top" Width="560" TextWrapping="Wrap"/>
+        <TextBlock Grid.Row="2" Name="ResultLabel" Height="150" TextWrapping="WrapWithOverflow"
+               Text="Result:" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top"/>
+        
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Left" 
+                    VerticalAlignment="Top" Margin="10,10,0,0">
+            <Button Content="Analyze Sentiment" Width="120" Click="AnalyzeSentimentButton_Click"/>
+            <Button Content="Extract Key Phrases" Width="120" Margin="10,0,0,0" Click="ExtractKeyPhrasesButton_Click"/>
+            <Button Content="Recognize Entities" Width="120" Margin="10,0,0,0" Click="RecognizeEntitiesButton_Click"/>
+            <Button Content="Detect Language" Width="120" Margin="10,0,0,0" Click="DetectLanguageButton_Click"/>
+            <Button Content="Summarize Text" Width="120" Margin="10,0,0,0" Click="SummarizeTextButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

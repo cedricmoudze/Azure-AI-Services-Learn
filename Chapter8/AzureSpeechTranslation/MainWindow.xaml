@@ -1,0 +1,20 @@
+﻿<Window x:Class="AzureSpeechTranslation.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Azure Speech Translation" Height="200" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition />
+        </Grid.RowDefinitions>
+        <ComboBox Name="CmbLanguages" Width="360" Height="30" 
+                  VerticalAlignment="Top" Margin="0,10,0,0"/>
+        <Button Name="btnTranslate" Content="Translate Speech" 
+                Width="150" Height="30" Grid.Row="1" 
+                Margin="0,10,0,0" Click="BtnTranslate_Click"/>
+        <TextBox Name="txtTranslation" Width="360" Height="80" 
+                 Margin="0,10,0,0" Grid.Row="2" 
+                 TextWrapping="Wrap" AcceptsReturn="True"/>
+    </Grid>
+</Window>
